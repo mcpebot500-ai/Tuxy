@@ -1,6 +1,6 @@
 # 🐧 Tuxy — Your Terminal Assistant for Windows
 
-**Tuxy** is a fast, lightweight command-line assistant that brings everyday productivity, file organization, and system tools into one clean terminal menu. Originally inspired by Linux workflows, it works seamlessly on both **Linux** and **Windows**.
+**Tuxy** is a fast, lightweight command-line assistant that brings everyday productivity, file organization, and system tools into one clean terminal menu. Originally inspired by Linux workflows, it works seamlessly on both **Windows**.
 
 ---
 
